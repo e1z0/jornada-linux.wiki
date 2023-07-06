@@ -33,3 +33,24 @@ Save it and run:
 apt-get update
 ```
 Now you can install any software with standard **debian** utils `apt-get install mc` or `apt install mc`
+
+## Compiling kernel
+
+There are some problems with the default kernel, like cisco aironet 350 pcmcia wireless card is not supported, you can use precompiled kernels in **kernels/linux-3.16.81-binaries** with name prefix `zImage_bX` they are the experimental releases for Jornada with various support.
+
+But you can build it by yourself! There is how. Copy kernel sources from kernels/linux-3.16.81 to /mnt/cf2/usr/src/linux
+```
+cp -r kernels/linux-3.16.81 /mnt/cf2/usr/src/linux
+```
+
+When in chroot environment you have to run:
+```
+cd /usr/src/linux
+make zImage&&make modules&&make modules_install
+```
+
+Then out of chroot you have to copy compiled kernel to the cf1 partition
+
+```
+cp /mnt/cf2/usr/src/linux/arch/arm/boot/zImage /mnt/cf1/
+```
