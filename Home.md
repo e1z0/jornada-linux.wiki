@@ -5,3 +5,6 @@ Welcome to the jornada-linux wiki!
 2. [Transferring System to the CF Card](system-install)
 3. [Getting Started With Freshly Installed Linux](getting-started)
 4. [Chrooting into existing Installation and installing additional software](chrooting)
+
+
+[Original tutorial sources](https://web.archive.org/web/20211128142308/http://www.sp-net.at/wiki/doku.php?id=jornada_j720_devuanlinux)
