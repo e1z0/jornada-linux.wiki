@@ -1,3 +1,3 @@
 Welcome to the jornada-linux wiki!
 
-[Partitioning CF Card](paritioning)
+[Partitioning CF Card](Partitioning)
