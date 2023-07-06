@@ -38,7 +38,7 @@ Now you can install any software with standard **debian** utils `apt-get install
 
 There are some problems with the default kernel, like cisco aironet 350 pcmcia wireless card is not supported, you can use precompiled kernels in **kernels/linux-3.16.81-binaries** with name prefix `zImage_bX` they are the experimental releases for Jornada with various support.
 
-But you can build it by yourself! There is how. Copy kernel sources from kernels/linux-3.16.81 to /mnt/cf2/usr/src/linux
+But you can build it by yourself! There is how. Copy kernel sources from kernels/linux-3.16.81 to /mnt/cf2/usr/src/linux (kernel config is already prepared for Jornada 720)
 ```
 cp -r kernels/linux-3.16.81 /mnt/cf2/usr/src/linux
 ```
